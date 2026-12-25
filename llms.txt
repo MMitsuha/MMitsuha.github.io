@@ -1,0 +1,18 @@
+﻿# 🌸 Musubi · 結び
+> Mitsuha 的个人博客，记录软件开发、网络配置、CTF 比赛笔记和日常生活。
+
+## Key Pages
+- [主页](https://blog.ksora.dev/)
+- [归档](https://blog.ksora.dev/archive/)
+- [关于我](https://blog.ksora.dev/about/)
+- [友链](https://blog.ksora.dev/friends/): 这里是我的朋友们，欢迎互相访问交流
+
+## Recent Posts
+- [公网 RCE 猎场：漏洞、PoC 与自动化利用管线](https://blog.ksora.dev/posts/when-automation-crosses-the-line/): 用大白话完整记录十二月公网 RCE 狩猎：十几条漏洞线的根因与可复现 PoC、从 200 到 634 的账本增长、一支几百台规模的自愈舰队是怎么建起来的——以及自动化在哪里越了线。
+- [把 Emby 打穿：从字幕参数注入到 AC-4 堆越界的完整利用实录](https://blog.ksora.dev/posts/emby-subtitle-rce/): 用大白话完整复盘 Emby 两个漏洞的利用链：密码重置接管、字幕接口参数注入、自造恶意 AC-4 帧触发解码器堆越界、函数指针劫持、任意文件写、system.xml 截断导致配置重置，再到 12-24 找到真正可写的 FfmpegOptions 端点、让任意编码器路径被执行——含全部 PoC、关键偏移与真机记录。
+- [用 Mihomo TUN 和旁路网关配置局域网透明代理](https://blog.ksora.dev/posts/transparent-proxy-using-side-gateway/): 记录在家庭局域网中用 DHCP 指定旁路网关的过程，分别讨论 IPv4 和 IPv6 下的配置差异。
+- [用 GitHub Actions 自动构建和部署 Hexo 博客](https://blog.ksora.dev/posts/use-github-action-to-auto-deploy-hexo/): 推送到 source 分支后，如何让 GitHub Actions 安装依赖、生成 Hexo 静态页面并自动部署。
+- [d3kernel 赛题复盘（中英双语）](https://blog.ksora.dev/posts/d3kernel-wp/): d3kernel 赛题的个人解题记录，附中文原文和英文译文。
+- [HGame Mini Writeup：四道赛题复盘](https://blog.ksora.dev/posts/hgame-mini-writeup/): 整理 HGame Mini 比赛中的 Enjoy Coffee、Vidar Mail、My Notebook 和 Go AHead 四道题的笔记。
+- [m0n1t0r Architecture: Rust Services and a React Dashboard](https://blog.ksora.dev/posts/m0n1t0r-arch/): An overview of the m0n1t0r project, its Rust components, and the React dashboard.
+- [Hello World](https://blog.ksora.dev/posts/hello-world/): 第一次用 Hexo 搭起这个博客，留下一篇简短的开站纪念。
