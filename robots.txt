@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /archive/?tag=
+Disallow: /archive/?category=
+Disallow: /archive/?uncategorized=
+
+Sitemap: https://blog.ksora.dev/sitemap-index.xml
